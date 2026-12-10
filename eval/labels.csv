@@ -1,0 +1,21 @@
+filename,vendor_name,invoice_number,invoice_date,due_date,subtotal,gst_amount,total_amount
+digital_sarah_chen_design_studio.pdf,Sarah Chen Design Studio,INV-2026-0042,2026-02-02,2026-03-04,5950.00,0.00,5950.00
+invoice_Ann Steele_33707.pdf,SuperStore,33707,2012-07-31,,11.36,,10.86
+invoice_Anne McFarland_35504.pdf,SuperStore,35504,2012-10-30,,53.01,,54.54
+invoice_Lycoris Saunders_16506.pdf,SuperStore,16506,2012-12-25,,2857.68,,2648.55
+invoice_Michelle Arnett_43317.pdf,SuperStore,43317,2012-01-20,,1650.72,,1739.69
+invoice_Valerie Takahito_22655.pdf,SuperStore,22655,2012-11-17,,6522.39,,6590.50
+scanned_ann_steele.pdf,SuperStore,33707,2012-07-31,,11.36,,10.86
+scanned_logo.pdf,Your Company Name,,,,150.00,7.50,157.50
+deg_lowres_digital_sarah_chen_design_studio.pdf,Sarah Chen Design Studio,INV-2026-0042,2026-02-02,2026-03-04,5950.00,0.00,5950.00
+deg_verylowres_digital_sarah_chen_design_studio.pdf,Sarah Chen Design Studio,INV-2026-0042,2026-02-02,2026-03-04,5950.00,0.00,5950.00
+deg_skewed_digital_sarah_chen_design_studio.pdf,Sarah Chen Design Studio,INV-2026-0042,2026-02-02,2026-03-04,5950.00,0.00,5950.00
+deg_noisy_digital_sarah_chen_design_studio.pdf,Sarah Chen Design Studio,INV-2026-0042,2026-02-02,2026-03-04,5950.00,0.00,5950.00
+deg_lowres_invoice_Ann Steele_33707.pdf,SuperStore,33707,2012-07-31,,11.36,,10.86
+deg_verylowres_invoice_Ann Steele_33707.pdf,SuperStore,33707,2012-07-31,,11.36,,10.86
+deg_skewed_invoice_Ann Steele_33707.pdf,SuperStore,33707,2012-07-31,,11.36,,10.86
+deg_noisy_invoice_Ann Steele_33707.pdf,SuperStore,33707,2012-07-31,,11.36,,10.86
+deg_lowres_invoice_Michelle Arnett_43317.pdf,SuperStore,43317,2012-01-20,,1650.72,,1739.69
+deg_verylowres_invoice_Michelle Arnett_43317.pdf,SuperStore,43317,2012-01-20,,1650.72,,1739.69
+deg_skewed_invoice_Michelle Arnett_43317.pdf,SuperStore,43317,2012-01-20,,1650.72,,1739.69
+deg_noisy_invoice_Michelle Arnett_43317.pdf,SuperStore,43317,2012-01-20,,1650.72,,1739.69

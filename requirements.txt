@@ -1,0 +1,13 @@
+pymupdf
+pytesseract
+pillow
+groq
+pydantic
+pandas
+openpyxl
+streamlit
+python-dotenv
+tesseract 
+google-api-python-client 
+google-auth-httplib2 
+google-auth-oauthlib

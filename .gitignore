@@ -1,0 +1,21 @@
+# secrets
+.env
+credentials.json
+token.json
+
+# local data created by running the app
+processed_emails.json
+invoices_master.xlsx
+
+# invoices you may not have the right to share
+sample_invoices/
+eval/invoices/
+
+# experiment output
+ocr_experiments/
+eval/results.csv
+
+# python
+venv/
+__pycache__/
+.pytest_cache/
