@@ -2,12 +2,17 @@
 
 Upload PDF invoices (digital or scanned) and get structured, validated data with every uncertain field flagged for a human to check. Results can be exported to Excel, and invoices can optionally be pulled from a Gmail label.
 
+
+
+https://github.com/user-attachments/assets/825cee8c-0ecc-49a7-b3f5-47a0de84fd2d
+
+
 > **Live demo:** [add your Hugging Face Spaces link]  
 > **Note:** the hosted demo supports PDF upload only. Gmail and master-Excel features run locally.
 
 
-![Review screen](docs/review-screen.png)
 <!-- Add 2-3 screenshots to a docs/ folder: summary table, side-by-side review, Excel output. -->
+<img width="836" height="401" alt="Screenshot 2026-12-10 115751" src="https://github.com/user-attachments/assets/76dff737-b8f4-45df-a86b-9b73da1c2e04" />
 
 ## What it does
 
