@@ -1,4 +1,4 @@
-# DocuFlow AI: Intelligent Invoice Extraction
+# DocuFlow AI: Invoice Extraction
 
 Upload PDF invoices (digital or scanned) and get structured, validated data with every uncertain field flagged for a human to check. Results can be exported to Excel, and invoices can optionally be pulled from a Gmail label.
 
@@ -7,8 +7,7 @@ Upload PDF invoices (digital or scanned) and get structured, validated data with
 https://github.com/user-attachments/assets/825cee8c-0ecc-49a7-b3f5-47a0de84fd2d
 
 
-> **Live demo:** [add your Hugging Face Spaces link]  
-> **Note:** the hosted demo supports PDF upload only. Gmail and master-Excel features run locally.
+> **Note:** Runs locally. There is no hosted demo, because the app needs a Tesseract install and sends invoice text to an external API.
 
 
 <!-- Add 2-3 screenshots to a docs/ folder: summary table, side-by-side review, Excel output. -->
