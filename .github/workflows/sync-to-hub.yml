@@ -21,4 +21,4 @@ jobs:
           github_repo_id: ${{ github.repository }}
           huggingface_repo_id: edaUsha/DocAI
           hf_token: ${{ secrets.HF_TOKEN }}
-          space_sdk: streamlit
+          space_sdk: gradio
